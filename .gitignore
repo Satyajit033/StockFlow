@@ -1,0 +1,20 @@
+# Dependencies & Builds
+node_modules/
+vendor/
+.next/
+out/
+build/
+public/storage
+
+# Environment & Credentials
+.env
+.env.local
+.env.*.local
+*.log
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
